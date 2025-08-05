@@ -1,0 +1,24 @@
+.weather-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.weather-input {
+    padding: 10px;
+    border: 1px solid #4d4d3b;
+    border-radius: 5px;
+    font-size: 17px;
+    background-color: #3b3b2d;
+}
+.weather-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4d4d3b;
+    color: white;
+    cursor: pointer;
+}
+.weather-button:hover {
+    background-color: #3b3b2d;
+}

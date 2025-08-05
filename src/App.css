@@ -1,0 +1,19 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 2rem;
+  text-align: center;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wrapper {
+  height: 600px;
+  background-color: #ffffff4f;
+  max-width: 450px;
+  width: 100%;
+  border-radius: 10px;
+}
+
